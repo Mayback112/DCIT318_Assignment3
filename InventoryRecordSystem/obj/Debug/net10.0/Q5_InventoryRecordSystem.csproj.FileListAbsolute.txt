@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/bin/Debug/net10.0/Q5_InventoryRecordSystem
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/bin/Debug/net10.0/Q5_InventoryRecordSystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/bin/Debug/net10.0/Q5_InventoryRecordSystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/bin/Debug/net10.0/Q5_InventoryRecordSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/bin/Debug/net10.0/Q5_InventoryRecordSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/Q5_InventoryRecordSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/Q5_InventoryRecordSystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/Q5_InventoryRecordSystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/Q5_InventoryRecordSystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/Q5_InventoryRecordSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/refint/Q5_InventoryRecordSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/Q5_InventoryRecordSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/Q5_InventoryRecordSystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q5_InventoryRecordSystem/obj/Debug/net10.0/ref/Q5_InventoryRecordSystem.dll

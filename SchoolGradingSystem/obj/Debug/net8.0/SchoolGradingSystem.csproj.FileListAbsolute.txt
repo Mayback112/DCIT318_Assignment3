@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/bin/Debug/net8.0/SchoolGradingSystem
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/bin/Debug/net8.0/SchoolGradingSystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/bin/Debug/net8.0/SchoolGradingSystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/bin/Debug/net8.0/SchoolGradingSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/bin/Debug/net8.0/SchoolGradingSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/SchoolGradingSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/SchoolGradingSystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/SchoolGradingSystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/SchoolGradingSystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/SchoolGradingSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/refint/SchoolGradingSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/SchoolGradingSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/SchoolGradingSystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/SchoolGradingSystem/obj/Debug/net8.0/ref/SchoolGradingSystem.dll

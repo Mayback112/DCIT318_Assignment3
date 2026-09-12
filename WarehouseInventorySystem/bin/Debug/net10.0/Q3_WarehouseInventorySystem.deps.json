@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Q3_WarehouseInventorySystem/1.0.0": {
+        "runtime": {
+          "Q3_WarehouseInventorySystem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Q3_WarehouseInventorySystem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

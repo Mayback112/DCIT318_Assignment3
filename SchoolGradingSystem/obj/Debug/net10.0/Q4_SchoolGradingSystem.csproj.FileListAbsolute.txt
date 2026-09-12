@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/bin/Debug/net10.0/Q4_SchoolGradingSystem
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/bin/Debug/net10.0/Q4_SchoolGradingSystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/bin/Debug/net10.0/Q4_SchoolGradingSystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/bin/Debug/net10.0/Q4_SchoolGradingSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/bin/Debug/net10.0/Q4_SchoolGradingSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/Q4_SchoolGradingSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/Q4_SchoolGradingSystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/Q4_SchoolGradingSystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/Q4_SchoolGradingSystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/Q4_SchoolGradingSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/refint/Q4_SchoolGradingSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/Q4_SchoolGradingSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/Q4_SchoolGradingSystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q4_SchoolGradingSystem/obj/Debug/net10.0/ref/Q4_SchoolGradingSystem.dll

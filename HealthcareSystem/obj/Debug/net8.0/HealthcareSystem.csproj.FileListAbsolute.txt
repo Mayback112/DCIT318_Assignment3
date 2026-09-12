@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/bin/Debug/net8.0/HealthcareSystem
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/bin/Debug/net8.0/HealthcareSystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/bin/Debug/net8.0/HealthcareSystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/bin/Debug/net8.0/HealthcareSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/bin/Debug/net8.0/HealthcareSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/HealthcareSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/HealthcareSystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/HealthcareSystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/HealthcareSystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/HealthcareSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/refint/HealthcareSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/HealthcareSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/HealthcareSystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/HealthcareSystem/obj/Debug/net8.0/ref/HealthcareSystem.dll

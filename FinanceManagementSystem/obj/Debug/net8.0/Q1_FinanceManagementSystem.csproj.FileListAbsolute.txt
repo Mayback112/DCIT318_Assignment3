@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/bin/Debug/net8.0/Q1_FinanceManagementSystem
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/bin/Debug/net8.0/Q1_FinanceManagementSystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/bin/Debug/net8.0/Q1_FinanceManagementSystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/bin/Debug/net8.0/Q1_FinanceManagementSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/bin/Debug/net8.0/Q1_FinanceManagementSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/Q1_FinanceManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/Q1_FinanceManagementSystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/Q1_FinanceManagementSystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/Q1_FinanceManagementSystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/Q1_FinanceManagementSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/refint/Q1_FinanceManagementSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/Q1_FinanceManagementSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/Q1_FinanceManagementSystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q1_FinanceManagementSystem/obj/Debug/net8.0/ref/Q1_FinanceManagementSystem.dll

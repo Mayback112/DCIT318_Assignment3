@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/bin/Debug/net10.0/Q2_HealthcareSystem
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/bin/Debug/net10.0/Q2_HealthcareSystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/bin/Debug/net10.0/Q2_HealthcareSystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/bin/Debug/net10.0/Q2_HealthcareSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/bin/Debug/net10.0/Q2_HealthcareSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/Q2_HealthcareSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/Q2_HealthcareSystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/Q2_HealthcareSystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/Q2_HealthcareSystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/Q2_HealthcareSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/refint/Q2_HealthcareSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/Q2_HealthcareSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/Q2_HealthcareSystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q2_HealthcareSystem/obj/Debug/net10.0/ref/Q2_HealthcareSystem.dll

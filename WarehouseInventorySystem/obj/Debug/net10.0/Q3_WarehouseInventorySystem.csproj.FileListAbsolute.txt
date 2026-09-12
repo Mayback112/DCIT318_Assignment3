@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/bin/Debug/net10.0/Q3_WarehouseInventorySystem
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/bin/Debug/net10.0/Q3_WarehouseInventorySystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/bin/Debug/net10.0/Q3_WarehouseInventorySystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/bin/Debug/net10.0/Q3_WarehouseInventorySystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/bin/Debug/net10.0/Q3_WarehouseInventorySystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/Q3_WarehouseInventorySystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/Q3_WarehouseInventorySystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/Q3_WarehouseInventorySystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/Q3_WarehouseInventorySystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/Q3_WarehouseInventorySystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/refint/Q3_WarehouseInventorySystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/Q3_WarehouseInventorySystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/Q3_WarehouseInventorySystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/Q3_WarehouseInventorySystem/obj/Debug/net10.0/ref/Q3_WarehouseInventorySystem.dll

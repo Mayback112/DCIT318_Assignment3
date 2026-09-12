@@ -1,0 +1,14 @@
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/bin/Debug/net8.0/InventoryRecordSystem
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/bin/Debug/net8.0/InventoryRecordSystem.deps.json
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/bin/Debug/net8.0/InventoryRecordSystem.runtimeconfig.json
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/bin/Debug/net8.0/InventoryRecordSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/bin/Debug/net8.0/InventoryRecordSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/InventoryRecordSystem.GeneratedMSBuildEditorConfig.editorconfig
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/InventoryRecordSystem.AssemblyInfoInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/InventoryRecordSystem.AssemblyInfo.cs
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/InventoryRecordSystem.csproj.CoreCompileInputs.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/InventoryRecordSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/refint/InventoryRecordSystem.dll
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/InventoryRecordSystem.pdb
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/InventoryRecordSystem.genruntimeconfig.cache
+/home/enscript/assignment/dcit318-assignment3-22012184/InventoryRecordSystem/obj/Debug/net8.0/ref/InventoryRecordSystem.dll
